@@ -83,6 +83,8 @@ build/
 !.vscode/extensions.json
 !.vscode/*.code-snippets
 
+.kiro/*
+
 # agents
 .claude/
 .context/
